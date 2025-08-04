@@ -1,0 +1,41 @@
+.lenteles-wrapper {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: sans-serif;
+  background-color: #6e2a2a1c;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.lenteles-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.lenteles-wrapper th,
+.lenteles-wrapper td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.lenteles-wrapper th {
+  background-color: #ad9f9f;
+}
+
+.teigiamas {
+  color: green;
+  font-weight: bold;
+}
+
+.neigiamas {
+  color: red;
+  font-weight: bold;
+}
+
+.nulis {
+  color: gray;
+  font-style: italic;
+}
